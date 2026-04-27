@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Print Props | Fabricación 3D para la Industria Audiovisual</title>
+<meta name="description" content="Props y atrezzo de alta definición para cine y televisión. Fabricación 3D experta en Barcelona. Entrega en 24h.">
+<link rel="icon" type="image/png" href="assets/images/logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="preloader-logo">
+    <img src="assets/images/logo.png" alt="Cargando Print Props...">
+  </div>
+</div>
+<script>
+  (function() {
+    const startTime = Date.now();
+    function hidePreloader() {
+      const preloader = document.getElementById('preloader');
+      if (preloader && !preloader.classList.contains('loaded')) {
+        preloader.classList.add('loaded');
+        document.body.classList.add('is-loaded');
+        setTimeout(() => preloader.remove(), 800);
+      }
+    }
+    window.addEventListener('load', () => {
+      const elapsed = Date.now() - startTime;
+      const remaining = Math.max(0, 2000 - elapsed);
+      setTimeout(hidePreloader, remaining);
+    });
+    // Fallback
+    setTimeout(hidePreloader, 5000);
+  })();
+</script>
+
+<!-- CUSTOM CURSOR -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="logo magnetic">Print Props</a>
+    <div class="status-tag">
+      <span class="status-dot"></span>
+      <span>Producción: Activa</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#services">Servicios</a></li>
+      <li><a href="#videos">Galería</a></li>
+      <li><a href="#materiales">Materiales</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <button class="nav-cta magnetic" id="openQuoteBtn">Solicitar Presupuesto</button>
+    <button class="nav-burger" id="burger" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <div class="status-tag">
+    <span class="status-dot"></span>
+    <span>Barcelona: Activa 🟢</span>
+  </div>
+  <a href="#services" class="mobile-link">Servicios</a>
+  <a href="#videos" class="mobile-link">Galería</a>
+  <a href="#materiales" class="mobile-link">Materiales</a>
+  <a href="#proceso" class="mobile-link">Proceso</a>
+  <a href="#faq" class="mobile-link">FAQ</a>
+  <a href="https://wa.me/34653071651" target="_blank" class="btn btn-primary mobile-link">Solicitar Presupuesto</a>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="hero-grid"></div>
+
+  <div class="hero-badge">
+    <span class="hero-badge-dot"></span>
+    Fabricación activa — Barcelona
+  </div>
+
+  <h1 class="hero-title">
+    <span class="line"><span class="word">Realismo</span></span>
+    <span class="line"><span class="word grad-text">absoluto.</span></span>
+    <span class="line"><span class="word">En 24 horas.</span></span>
+  </h1>
+
+  <p class="hero-sub">Diseñamos y fabricamos props para la industria cinematográfica con impresión 3D de extrema resolución. Del archivo CAD al set de rodaje, sin fisuras.</p>
+
+  <div class="hero-actions">
+    <a href="https://wa.me/34653071651" target="_blank" class="btn btn-primary magnetic">Iniciar Proyecto →</a>
+    <a href="#services" class="btn btn-ghost">Ver Servicios</a>
+  </div>
+
+  <div class="hero-features">
+    <div class="hf-item">
+      <svg class="hf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      Resolución 8K
+    </div>
+    <div class="hf-item">
+      <svg class="hf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      Entrega en 24h
+    </div>
+    <div class="hf-item">
+      <svg class="hf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      Acabados Cine
+    </div>
+    <div class="hf-item">
+      <svg class="hf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+      +12 Materiales
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    Scroll
+  </div>
+</header>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-item reveal">
+      <div class="stat-num" data-target="200">0</div>
+      <div class="stat-label">Props entregados</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-1">
+      <div class="stat-num" data-target="24">0</div>
+      <div class="stat-label">Horas de entrega</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-2">
+      <div class="stat-num">8K</div>
+      <div class="stat-label">Resolución de resina</div>
+    </div>
+    <div class="stat-item reveal reveal-delay-3">
+      <div class="stat-num" data-target="100">0</div>
+      <div class="stat-label">% Satisfacción</div>
+    </div>
+  </div>
+</div>
+
+<!-- CLIENTS -->
+<div class="clients-bar">
+  <div class="clients-label">Confianza de la industria</div>
+  <div style="overflow:hidden;">
+    <div class="marquee-track" id="marquee">
+      <img src="assets/images/client_logos.png" alt="Clientes" style="height:40px;object-fit:contain;width:auto;max-width:600px;">
+      <img src="assets/images/client_logos.png" alt="Clientes" style="height:40px;object-fit:contain;width:auto;max-width:600px;">
+      <img src="assets/images/client_logos.png" alt="Clientes" style="height:40px;object-fit:contain;width:auto;max-width:600px;">
+      <img src="assets/images/client_logos.png" alt="Clientes" style="height:40px;object-fit:contain;width:auto;max-width:600px;">
+      <img src="assets/images/client_logos.png" alt="Clientes" style="height:40px;object-fit:contain;width:auto;max-width:600px;">
+      <img src="assets/images/client_logos.png" alt="Clientes" style="height:40px;object-fit:contain;width:auto;max-width:600px;">
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Servicios</span>
+      <h2 class="section-title reveal reveal-delay-1">Ingeniería para el set.</h2>
+      <p class="section-sub reveal reveal-delay-2">Cuatro tecnologías diseñadas para responder a cualquier necesidad de arte, a cualquier escala.</p>
+    </div>
+
+    <div class="bento-grid">
+      <!-- HERO PROPS - LARGE -->
+      <div class="bento bento-a reveal">
+        <div class="bento-img-wrap">
+          <img src="assets/images/premium_prop_detail.png" alt="Hero Props" class="bento-img">
+        </div>
+        <div class="bento-content">
+          <div class="bento-tag">Categoría 01</div>
+          <h3 class="bento-title">Hero Props.</h3>
+          <p class="bento-desc">Acabados nivel joyería. La más alta resolución del mercado. Listos para primeros planos inmaculados en cámaras 8K RAW.</p>
+          <div>
+            <span class="bento-chip">Resina 8K</span>
+            <span class="bento-chip">First-look ready</span>
+            <span class="bento-chip">Acabado espejo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- STUNT -->
+      <div class="bento bento-b reveal reveal-delay-1">
+        <div class="bento-img-wrap">
+          <img src="assets/images/stunt_props_card_1776782629106.png" alt="Stunt Props" class="bento-img">
+        </div>
+        <div class="bento-content">
+          <div class="bento-tag">Categoría 02</div>
+          <h3 class="bento-title">Stunt Props.</h3>
+          <p class="bento-desc">Caucho táctico flexible. Irrompibles y 100% seguros para acción severa.</p>
+        </div>
+      </div>
+
+      <!-- ELECTRONICS -->
+      <div class="bento bento-c reveal reveal-delay-2">
+        <div class="bento-img-wrap">
+          <img src="assets/images/electronics_sfx_card_1776782649478.png" alt="Electronics" class="bento-img">
+        </div>
+        <div class="bento-content">
+          <div class="bento-tag">Categoría 03</div>
+          <h3 class="bento-title">Electrónica.</h3>
+          <p class="bento-desc">Microcontroladores y servos ocultos en carcasas perfectas.</p>
+        </div>
+      </div>
+
+      <!-- SET DRESSING -->
+      <div class="bento bento-d reveal">
+        <div class="bento-content" style="height:100%;display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="bento-icon">🎬</div>
+            <div class="bento-tag">Categoría 04</div>
+            <h3 class="bento-title">Set Dressing.</h3>
+            <p class="bento-desc">Fabricación aditiva a gran escala. Atrezzo volumétrico en tiempo récord.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SFX -->
+      <div class="bento bento-e reveal reveal-delay-1">
+        <div class="bento-content" style="height:100%;display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="bento-icon">⚡</div>
+            <div class="bento-tag">Categoría 05</div>
+            <h3 class="bento-title">SFX Props.</h3>
+            <p class="bento-desc">Props con efectos especiales integrados. Luces, humo, movimiento automático.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MOLDS -->
+      <div class="bento bento-f reveal reveal-delay-2">
+        <div class="bento-content" style="height:100%;display:flex;flex-direction:column;justify-content:space-between;">
+          <div>
+            <div class="bento-icon">🧊</div>
+            <div class="bento-tag">Categoría 06</div>
+            <h3 class="bento-title">Moldes.</h3>
+            <p class="bento-desc">Matrices de producción para duplicar props en silicona o resina en serie.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section id="videos" class="section video-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">En Acción</span>
+      <h2 class="section-title reveal reveal-delay-1">El poder detrás de cámara.</h2>
+      <p class="section-sub reveal reveal-delay-2">Descubre cómo nuestros props impresos en 3D se integran a la perfección en superproducciones y cortometrajes.</p>
+    </div>
+    
+    <div class="video-grid">
+      <!-- Video 1 -->
+      <div class="video-card reveal" data-video-src="https://www.youtube.com/embed/y9j-Ba5QA_c?autoplay=1&mute=1">
+        <img src="assets/images/apple_hero_props_1776786343988.png" alt="Hero Props Video">
+        <div class="video-overlay">
+          <button class="play-btn magnetic">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+        </div>
+      </div>
+      <!-- Video 2 (Local) -->
+      <div class="video-card reveal reveal-delay-1" data-video-file="videos/gemini_generated_video_C1756D82.MP4">
+        <video src="videos/gemini_generated_video_C1756D82.MP4" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;"></video>
+        <div class="video-overlay">
+          <button class="play-btn magnetic">
+            <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIALS -->
+<section id="materiales" class="section materials-section">
+  <div class="container">
+    <div class="materials-grid">
+      <div>
+        <span class="section-label reveal">Materiales</span>
+        <h2 class="section-title reveal reveal-delay-1">El material correcto para cada escena.</h2>
+        <p class="section-sub reveal reveal-delay-2" style="margin-top:16px;">Seleccionamos entre más de 12 materiales según las necesidades del plano, la acción y el acabado final.</p>
+        <div class="mat-list" style="margin-top:48px;">
+          <div class="mat-item reveal">
+            <div class="mat-dot" style="background:#0066CC;"></div>
+            <div class="mat-name">Resina 8K</div>
+            <div class="mat-spec">0.025mm resolución</div>
+            <div class="mat-badge">HERO</div>
+          </div>
+          <div class="mat-item reveal reveal-delay-1">
+            <div class="mat-dot" style="background:#5B32FF;"></div>
+            <div class="mat-name">FDM Industrial</div>
+            <div class="mat-spec">Alta resistencia</div>
+            <div class="mat-badge">VOLUMEN</div>
+          </div>
+          <div class="mat-item reveal reveal-delay-2">
+            <div class="mat-dot" style="background:#EC4899;"></div>
+            <div class="mat-name">TPU Flexible</div>
+            <div class="mat-spec">Caucho táctico</div>
+            <div class="mat-badge">STUNT</div>
+          </div>
+          <div class="mat-item reveal reveal-delay-3">
+            <div class="mat-dot" style="background:#F59E0B;"></div>
+            <div class="mat-name">Fibra de Carbono</div>
+            <div class="mat-spec">Ultra ligero</div>
+            <div class="mat-badge">PREMIUM</div>
+          </div>
+          <div class="mat-item reveal">
+            <div class="mat-dot" style="background:#10B981;"></div>
+            <div class="mat-name">Resina Transparente</div>
+            <div class="mat-spec">Óptica perfecta</div>
+            <div class="mat-badge">SFX</div>
+          </div>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="mat-img-wrap">
+          <img src="assets/images/materials_specs.png" alt="Materiales de impresión 3D" style="width:100%;display:block;">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="proceso" class="section process-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Proceso</span>
+      <h2 class="section-title reveal reveal-delay-1">Proceso invisible.</h2>
+      <p class="section-sub reveal reveal-delay-2">Velocidad sin compromisos. Entendemos el ritmo de un rodaje y operamos con total transparencia técnica.</p>
+    </div>
+    <div class="process-track">
+      <div class="p-step reveal">
+        <div class="p-num">01</div>
+        <h3>Análisis de viabilidad</h3>
+        <p>Envíanos los archivos CAD o la referencia del departamento de arte. Determinamos viabilidad técnica, materiales y coste en menos de 2 horas.</p>
+        <span class="p-time">⏱ ~2 horas</span>
+      </div>
+      <div class="p-step reveal reveal-delay-1">
+        <div class="p-num">02</div>
+        <h3>Fabricación 24/7</h3>
+        <p>Granjas de impresión operando sin paros. Seleccionamos Resina 8K o FDM Industrial según las especificaciones del prop y la urgencia del rodaje.</p>
+        <span class="p-time">⏱ 6–18 horas</span>
+      </div>
+      <div class="p-step reveal reveal-delay-2">
+        <div class="p-num">03</div>
+        <h3>Entrega en set</h3>
+        <p>Postprocesado experto, acabado final y entrega directa en el set (Barcelona) o envío blindado express a Península en menos de 24h desde aprobación.</p>
+        <span class="p-time">⏱ 24h totales</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STUDIO -->
+<section id="estudio" class="studio-section">
+  <div class="studio-inner">
+    <div class="studio-img">
+      <img src="assets/images/studio_interior.png" alt="Estudio Print Props Barcelona">
+    </div>
+    <div class="studio-text">
+      <span class="section-label reveal">El Estudio</span>
+      <h2 class="section-title reveal reveal-delay-1" style="margin-top:16px;">Infraestructura de grado industrial.</h2>
+      <p class="section-sub reveal reveal-delay-2" style="margin-top:20px;">Nuestro estudio en Barcelona opera 24/7 con la maquinaria más precisa del mercado.</p>
+      <div class="spec-list">
+        <div class="spec-row reveal">
+          <span class="spec-key">Resolución de capa máxima</span>
+          <span class="spec-val">0.025 mm</span>
+        </div>
+        <div class="spec-row reveal reveal-delay-1">
+          <span class="spec-key">Impresoras activas</span>
+          <span class="spec-val">12 unidades</span>
+        </div>
+        <div class="spec-row reveal reveal-delay-2">
+          <span class="spec-key">Capacidad de volumen</span>
+          <span class="spec-val">800 × 600 × 400 mm</span>
+        </div>
+        <div class="spec-row reveal reveal-delay-3">
+          <span class="spec-key">Materiales disponibles</span>
+          <span class="spec-val">+12 materiales</span>
+        </div>
+        <div class="spec-row reveal">
+          <span class="spec-key">Operación</span>
+          <span class="spec-val">24 / 7 / 365</span>
+        </div>
+        <div class="spec-row reveal reveal-delay-1">
+          <span class="spec-key">Ubicación</span>
+          <span class="spec-val">Barcelona, España</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS / CASE STUDIES -->
+<section id="proyectos" class="section projects-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Casos de Éxito</span>
+      <h2 class="section-title reveal reveal-delay-1">Impacto real en el set.</h2>
+      <p class="section-sub reveal reveal-delay-2">Nuestros props no solo son piezas técnicas, son herramientas narrativas utilizadas en grandes producciones.</p>
+    </div>
+
+    <div class="project-grid">
+      <div class="project-card reveal">
+        <div class="project-img">
+          <img src="assets/images/premium_prop_detail.png" alt="Proyecto Cine">
+        </div>
+        <div class="project-content">
+          <div class="project-client">Netflix España</div>
+          <h3 class="project-title">Réplica funcional de terminal táctico.</h3>
+          <p class="project-desc">Desarrollamos una serie de props electrónicos con iluminación integrada y respuesta táctica para una serie de ciencia ficción.</p>
+          <div class="project-tags">
+            <span>Electrónica SFX</span>
+            <span>Resina 8K</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-img">
+          <img src="assets/images/stunt_props_card_1776782629106.png" alt="Proyecto Stunt">
+        </div>
+        <div class="project-content">
+          <div class="project-client">Productora Independiente</div>
+          <h3 class="project-title">Atrezzo de seguridad para secuencias de acción.</h3>
+          <p class="project-desc">Fabricación de 50 réplicas de armas blancas en caucho flexible (TPU) para coreografías de combate severo.</p>
+          <div class="project-tags">
+            <span>Stunt Props</span>
+            <span>Seguridad</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonials-section">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label reveal">Testimonios</span>
+      <h2 class="section-title reveal reveal-delay-1">La industria habla.</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card reveal">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Increíble nivel de detalle en los hero props. Los primeros planos en cámara 8K eran perfectos. Entrega en menos de 18 horas desde la aprobación del diseño."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">MP</div>
+          <div>
+            <div class="testi-name">Marc Puig</div>
+            <div class="testi-role">Jefe de Arte · Producción Netflix España</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-1">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"Los stunt props aguantaron 6 semanas de rodaje intenso sin una sola rotura. La flexibilidad del TPU es exactamente lo que necesitábamos para las secuencias de acción."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SR</div>
+          <div>
+            <div class="testi-name">Sílvia Roca</div>
+            <div class="testi-role">Coordinadora de Dobles · Feature Film</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal reveal-delay-2">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">"El set dressing que fabricaron transformó completamente el espacio. 40 piezas únicas en 48 horas. Imposible conseguirlo de otra manera con nuestro presupuesto."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JL</div>
+          <div>
+            <div class="testi-name">Jordi Llopis</div>
+            <div class="testi-role">Director de Arte · TVE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section faq-section">
+  <div class="container">
+    <div class="faq-grid">
+      <div>
+        <span class="section-label reveal">FAQ</span>
+        <h2 class="section-title reveal reveal-delay-1" style="margin-top:16px;">Preguntas frecuentes.</h2>
+        <p class="section-sub reveal reveal-delay-2" style="margin-top:20px;">Todo lo que necesitas saber antes de empezar tu proyecto.</p>
+        <a href="https://wa.me/34653071651" target="_blank" class="btn btn-primary magnetic reveal" style="margin-top:48px;">¿Más dudas? Escríbenos →</a>
+      </div>
+      <div class="faq-list reveal reveal-delay-1">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq1">¿Cuál es el tiempo mínimo de producción? <span class="faq-icon">+</span></button>
+          <div class="faq-a" id="faq1"><p>En piezas estándar podemos entregar en 12–18 horas desde la aprobación del archivo. Para pedidos complejos o sets completos, el plazo es de 24–48 horas. Siempre te damos un tiempo estimado real antes de confirmar.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq2">¿Necesito tener el archivo 3D listo? <span class="faq-icon">+</span></button>
+          <div class="faq-a" id="faq2"><p>No es imprescindible. Si tienes referencias fotográficas, bocetos o el prop original, nuestro equipo puede encargarse del modelado 3D. El coste de modelado se presupuesta por separado.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq3">¿Qué acabados están disponibles? <span class="faq-icon">+</span></button>
+          <div class="faq-a" id="faq3"><p>Ofrecemos lijado, imprimación, pintura al aerógrafo, metalizado, patinado envejecido, cromado, y acabado texturas customizadas. Todos los acabados son aplicados por nuestros artistas de atrezzo.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq4">¿Hacéis entregas fuera de Barcelona? <span class="faq-icon">+</span></button>
+          <div class="faq-a" id="faq4"><p>Sí. Entregamos a toda la Península Ibérica mediante mensajería express blindada. También coordinamos con servicios de mensajería internacional para rodajes en Europa.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false" aria-controls="faq5">¿Cuál es el tamaño máximo de pieza? <span class="faq-icon">+</span></button>
+          <div class="faq-a" id="faq5"><p>Nuestras impresoras industriales permiten volúmenes de hasta 800×600×400mm en una sola pieza. Para objetos más grandes fabricamos por secciones y ensamblamos con uniones invisibles.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <span class="section-label reveal">Solicitar Cotización</span>
+    <h2 class="reveal reveal-delay-1">Haz realidad tu<br><span class="grad-text">próximo gran prop.</span></h2>
+    <p class="reveal reveal-delay-2" style="margin-bottom:40px;">Cuéntanos los detalles de tu producción y recibe un análisis de viabilidad técnica en menos de 4h.</p>
+    
+    <div class="contact-form reveal reveal-delay-3">
+      <form id="quoteForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Nombre completo</label>
+            <input type="text" class="form-control" placeholder="Ej. Marc Puig" required>
+          </div>
+          <div class="form-group">
+            <label>Empresa / Productora</label>
+            <input type="text" class="form-control" placeholder="Ej. Netflix España" required>
+          </div>
+          <div class="form-group">
+            <label>Email profesional</label>
+            <input type="email" class="form-control" placeholder="marc@productora.com" required>
+          </div>
+          <div class="form-group">
+            <label>Tipo de Servicio</label>
+            <select class="form-control" required>
+              <option value="">Selecciona tecnología</option>
+              <option value="hero">Hero Props (Resina 8K)</option>
+              <option value="stunt">Stunt Props (Caucho Flexible)</option>
+              <option value="sfx">SFX & Electrónica</option>
+              <option value="large">Set Dressing Gran Escala</option>
+            </select>
+          </div>
+          <div class="form-group" style="grid-column: span 2;">
+            <label>Descripción del proyecto</label>
+            <textarea class="form-control" placeholder="Explícanos brevemente qué necesitas fabricar, dimensiones y uso en set..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Enviar Solicitud de Cotización →</button>
+      </form>
+    </div>
+
+    <div class="cta-contact-info reveal reveal-delay-4">
+      <a href="mailto:info@printprops.es">✉ info@printprops.es</a>
+      <a href="tel:+34653071651">📞 +34 653 071 651</a>
+      <span>📍 Barcelona, España</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo" style="background:none;-webkit-text-fill-color:#fff;">Print Props</div>
+        <p>Fabricación 3D de alta definición para la industria audiovisual. Barcelona.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <a href="#services">Hero Props</a>
+        <a href="#services">Stunt Props</a>
+        <a href="#services">Electrónica</a>
+        <a href="#services">Set Dressing</a>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <a href="#estudio">El Estudio</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/34653071651">WhatsApp</a>
+        <a href="mailto:info@printprops.es">Email</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Print Props. Todos los derechos reservados.</p>
+      <p><a href="#">Política de Privacidad</a> · <a href="#">Términos de Uso</a></p>
+    </div>
+  </div>
+</footer>
+
+</div>
+
+<!-- VIDEO MODAL -->
+<div class="modal" id="videoModal">
+  <button class="modal-close" id="closeModal" aria-label="Cerrar modal">&times;</button>
+  <div class="modal-content">
+    <div class="modal-video-container" id="videoContainer">
+      <!-- El contenido del simulador de video se inserta aquí por JS -->
+    </div>
+  </div>
+</div>
+
+<!-- QUOTE MODAL -->
+<div class="modal" id="quoteModal">
+  <button class="modal-close" id="closeQuoteModal" aria-label="Cerrar modal">&times;</button>
+  <div class="modal-form-content" id="modalFormContent">
+    <span class="section-label">Cotización Express</span>
+    <h2 style="margin-bottom:24px;">Configura tu pedido.</h2>
+    <!-- El formulario se clona aquí mediante JS para no duplicar código -->
+  </div>
+</div>
+
+<script>
+// PRELOADER
+// MOBILE MENU
+const burger = document.getElementById('burger');
+const mobileMenu = document.getElementById('mobileMenu');
+const mobileLinks = document.querySelectorAll('.mobile-link');
+
+burger.addEventListener('click', () => {
+  const isOpen = burger.classList.toggle('active');
+  mobileMenu.classList.toggle('active');
+  burger.setAttribute('aria-expanded', isOpen);
+  
+  // Animación en cascada de los enlaces
+  if (isOpen) {
+    mobileLinks.forEach((link, index) => {
+      link.style.transitionDelay = `${0.1 + index * 0.1}s`;
+    });
+  } else {
+    mobileLinks.forEach(link => {
+      link.style.transitionDelay = '0s';
+    });
+  }
+});
+
+mobileLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    burger.classList.remove('active');
+    mobileMenu.classList.remove('active');
+  });
+});
+
+// CURSOR
+const isTouch = window.matchMedia("(pointer: coarse)").matches;
+if(!isTouch) {
+  document.body.classList.add('custom-cursor');
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursor-ring');
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cursor.style.left=mx+'px';cursor.style.top=my+'px';});
+  function animRing(){
+    if(Math.abs(mx-rx)>0.1 || Math.abs(my-ry)>0.1) {
+      rx+=(mx-rx)*.12; ry+=(my-ry)*.12; 
+      ring.style.left=rx+'px'; ring.style.top=ry+'px';
+    }
+    requestAnimationFrame(animRing);
+  }
+  animRing();
+  document.querySelectorAll('a,button,.magnetic,.video-card').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{ring.style.width='60px';ring.style.height='60px';ring.style.borderColor='rgba(0,102,204,.5)';});
+    el.addEventListener('mouseleave',()=>{ring.style.width='40px';ring.style.height='40px';ring.style.borderColor='rgba(0,0,0,.4)';});
+  });
+}
+
+// NAVBAR SCROLL
+const nav=document.getElementById('navbar');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>40);});
+
+// SCROLL REVEAL
+const ro=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in-view');ro.unobserve(e.target);}});
+},{threshold:.12,rootMargin:'0px 0px -60px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+// COUNTER ANIMATION
+function animCount(el){
+  const target=+el.dataset.target;
+  if(!target)return;
+  let count=0;
+  const step=target/60;
+  const timer=setInterval(()=>{
+    count+=step;
+    if(count>=target){count=target;clearInterval(timer);}
+    el.textContent=Math.floor(count)+(target===100?'%':target===24?'h':'+');
+  },25);
+}
+const co=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){animCount(e.target);co.unobserve(e.target);}});
+},{threshold:.5});
+document.querySelectorAll('[data-target]').forEach(el=>co.observe(el));
+
+// BENTO 3D TILT & MOUSE GLOW
+if(!isTouch) {
+  document.querySelectorAll('.bento').forEach(card=>{
+    card.addEventListener('mousemove',e=>{
+      const r=card.getBoundingClientRect();
+      const cx=e.clientX-r.left;
+      const cy=e.clientY-r.top;
+      card.style.setProperty('--mx',cx+'px');
+      card.style.setProperty('--my',cy+'px');
+      
+      const rx = (cy - r.height/2) / r.height * -12;
+      const ry = (cx - r.width/2) / r.width * 12;
+      card.style.transform = `perspective(1200px) translateY(-4px) scale(1.01) rotateX(${rx}deg) rotateY(${ry}deg)`;
+    });
+    card.addEventListener('mouseleave',()=>{
+      card.style.transform = '';
+    });
+  });
+}
+
+// FAQ ACCORDION
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.parentElement;
+    const isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>{
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen) {
+      item.classList.add('open');
+      btn.setAttribute('aria-expanded','true');
+    }
+  });
+});
+
+// MAGNETIC BUTTONS (Lerped)
+if(!isTouch) {
+  document.querySelectorAll('.magnetic').forEach(el=>{
+    let mX=0, mY=0, rX=0, rY=0;
+    let isHover=false;
+    
+    function updateMag() {
+      if(isHover) {
+        rX += (mX - rX) * 0.15;
+        rY += (mY - rY) * 0.15;
+        el.style.setProperty('--tx', (rX*.2)+'px');
+        el.style.setProperty('--ty', (rY*.2)+'px');
+        requestAnimationFrame(updateMag);
+      } else {
+        el.style.setProperty('--tx', '0px');
+        el.style.setProperty('--ty', '0px');
+      }
+    }
+
+    el.addEventListener('mousemove',e=>{
+      const r=el.getBoundingClientRect();
+      mX=e.clientX-r.left-r.width/2;
+      mY=e.clientY-r.top-r.height/2;
+    });
+    el.addEventListener('mouseenter',()=>{
+      isHover=true;
+      el.classList.add('js-hover');
+      updateMag();
+    });
+    el.addEventListener('mouseleave',()=>{
+      isHover=false;
+      el.classList.remove('js-hover');
+    });
+  });
+}
+
+// HERO PARALLAX
+window.addEventListener('scroll',()=>{
+  const sy=window.scrollY;
+  const ht=window.innerHeight;
+  if(sy<ht){
+    document.querySelectorAll('.orb').forEach((o,i)=>{
+      o.style.transform=`translateY(${sy*(0.2+i*.05)}px)`;
+    });
+  }
+});
+
+// SCROLL PROGRESS BAR
+const bar=document.createElement('div');
+bar.style.cssText='position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#0066CC,#5B32FF);z-index:2000;transition:width .1s;pointer-events:none;';
+document.body.appendChild(bar);
+window.addEventListener('scroll',()=>{
+  const p=window.scrollY/(document.body.scrollHeight-window.innerHeight);
+  bar.style.width=(p*100)+'%';
+});
+
+// VIDEO MODAL
+const modal = document.getElementById('videoModal');
+const container = document.getElementById('videoContainer');
+const closeBtn = document.getElementById('closeModal');
+
+document.querySelectorAll('.video-card').forEach(card => {
+  card.addEventListener('click', () => {
+    if(card.hasAttribute('data-video-file')) {
+      const vidSrc = card.getAttribute('data-video-file');
+      container.innerHTML = `<video src="${vidSrc}" controls autoplay style="width: 100%; height: 100%; object-fit: cover;"></video>`;
+    } else {
+      const imgSrc = card.querySelector('img').src;
+      container.innerHTML = `<div class="simulated-video"><img src="${imgSrc}" alt="Video Animado"></div>`;
+    }
+    modal.classList.add('active');
+  });
+});
+
+closeBtn.addEventListener('click', () => {
+  modal.classList.remove('active');
+  setTimeout(() => container.innerHTML = '', 400);
+});
+
+// QUOTE MODAL & FORM LOGIC
+const quoteModal = document.getElementById('quoteModal');
+const quoteBtn = document.getElementById('openQuoteBtn');
+const closeQuoteBtn = document.getElementById('closeQuoteModal');
+const mainForm = document.getElementById('quoteForm');
+const modalFormContent = document.getElementById('modalFormContent');
+
+quoteBtn.addEventListener('click', () => {
+  // Clonar el formulario principal para el modal si no está ya
+  if(!modalFormContent.querySelector('form')) {
+    const clone = mainForm.cloneNode(true);
+    clone.id = 'modalQuoteForm';
+    modalFormContent.appendChild(clone);
+    setupFormSubmission(clone);
+  }
+  quoteModal.classList.add('active');
+});
+
+closeQuoteBtn.addEventListener('click', () => quoteModal.classList.remove('active'));
+
+function setupFormSubmission(form) {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const btn = form.querySelector('button');
+    const originalText = btn.innerHTML;
+    btn.innerHTML = 'Enviando...';
+    btn.style.opacity = '0.7';
+    btn.disabled = true;
+
+    setTimeout(() => {
+      form.innerHTML = `
+        <div style="text-align:center;padding:40px 0;">
+          <div style="font-size:48px;margin-bottom:20px;">✅</div>
+          <h3 style="font-size:24px;margin-bottom:12px;">¡Solicitud Recibida!</h3>
+          <p style="color:var(--muted);">Nuestro equipo de ingeniería analizará tu propuesta y te contactará en menos de 4 horas.</p>
+          <button class="btn btn-ghost" style="margin-top:24px;" onclick="location.reload()">Cerrar</button>
+        </div>
+      `;
+    }, 2000);
+  });
+}
+
+setupFormSubmission(mainForm);
+
+// BENTO PARALLAX
+const bentoImages = document.querySelectorAll('.bento-img');
+function updateParallax() {
+  bentoImages.forEach(img => {
+    const rect = img.parentElement.getBoundingClientRect();
+    const windowHeight = window.innerHeight;
+    if (rect.top < windowHeight && rect.bottom > 0) {
+      const scrollFraction = (windowHeight - rect.top) / (windowHeight + rect.height);
+      const translateY = (scrollFraction - 0.5) * 40; // Movimiento de 40px
+      img.style.transform = `translateY(${translateY}px) scale(1.1)`;
+    }
+  });
+}
+window.addEventListener('scroll', updateParallax);
+
+// REAL-TIME STATUS (Barcelona)
+function updateStatus() {
+  const statusLabels = document.querySelectorAll('.status-tag span:last-child');
+  const now = new Date();
+  const options = { hour: '2-digit', minute: '2-digit', second: '2-digit', timeZone: 'Europe/Madrid' };
+  const timeStr = now.toLocaleTimeString('es-ES', options);
+  statusLabels.forEach(label => {
+    label.innerHTML = `Barcelona: ${timeStr} — Activa 🟢`;
+  });
+}
+setInterval(updateStatus, 1000);
+updateStatus();
+
+// Close on background click
+window.addEventListener('click', (e) => {
+  if (e.target === modal) {
+    modal.classList.remove('active');
+    setTimeout(() => container.innerHTML = '', 400);
+  }
+  if (e.target === quoteModal) {
+    quoteModal.classList.remove('active');
+  }
+});
+</script>
+</body>
+</html>
